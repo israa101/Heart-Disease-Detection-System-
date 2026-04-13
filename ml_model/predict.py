@@ -67,10 +67,10 @@ if __name__ == "__main__":
     
     print("⏳ Processing raw patient data (scaling & encoding) and running ML Model...")
     pred, probs = make_prediction(sample_patient)
-    risk = "High Risk" if pred == 1 else "Low Risk"
+    risk = "High Risk" if pred == 0 else "Low Risk"
     
     print("\n" + "="*50)
     print(f"🤖 ML MODEL PREDICTION: {risk.upper()}")
     print("="*50)
-    print(f"Probability of being Healthy (Low Risk) : {probs[0]*100:.2f}%")
-    print(f"Probability of Heart Disease (High Risk): {probs[1]*100:.2f}%")
+    print(f"Probability of being Healthy (Low Risk) : {probs[1]*100:.2f}%")
+    print(f"Probability of Heart Disease (High Risk): {probs[0]*100:.2f}%")
