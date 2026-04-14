@@ -29,8 +29,8 @@ The dataset underwent rigorous preprocessing (handling duplicates, missing value
 ## 🤖 2. Machine Learning Model (Decision Tree)
 We built a robust, non-overfitting Decision Tree model. Using `GridSearchCV`, the model dynamically found the best hyperparameters:
 - `class_weight`: 'balanced'
-- `max_depth`: 6
-- `min_samples_split`: 5
+- `max_depth`: 3
+- `min_samples_split`: 20
 
 ### 📈 Final Performance Metrics:
 On an unseen test set (20% of the dataset), the model achieved highly realistic and reliable medical metrics:
